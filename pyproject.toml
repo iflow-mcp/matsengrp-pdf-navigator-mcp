@@ -3,7 +3,7 @@ requires = ["setuptools>=45", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "pdf-navigator-mcp"
+name = "iflow-mcp_matsengrp-pdf-navigator-mcp"
 version = "0.1.0"
 description = "Comprehensive MCP server for PDF reading, navigation, and text search"
 readme = "README.md"
